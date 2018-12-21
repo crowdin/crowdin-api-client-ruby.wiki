@@ -1,1 +1,1 @@
-Welcome to the crowdin-api wiki! By: MOHAMMED ISRAIL
+Welcome to the crowdin-api wiki!
